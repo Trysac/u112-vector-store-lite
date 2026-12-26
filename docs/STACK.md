@@ -3,7 +3,7 @@
 - **Python**: `>=3.10` (required for modern typing).
 - **Build System**: `uv`.
 - **Quality Tools**: `ruff` (lint/format), `mypy` (strict type checking), `pytest`.
-- **Infrastructure**: GitHub Actions, Dependabot.
+- **Infrastructure**: GitHub Actions.
 
 ## Discarded
 
